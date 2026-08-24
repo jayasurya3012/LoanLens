@@ -5,16 +5,6 @@
 Predicts Probability of Default (PD) on LendingClub loans using ensemble ML models,
 explains decisions with SHAP, and surfaces insights via an LLM chatbot and interactive dashboard.
 
-## Team
-
-| Member | Role | Module |
-|---|---|---|
-| Subramanian Raj Narayanan | Project Coordinator / Technical Lead | SHAP + LLM Integration |
-| Aneesh Jayan Prabhu | Data & Modelling Lead | XGBoost |
-| Balamadhan Sivaraman | Engineering Lead | LightGBM |
-| Kalaivani Ravichandran | Documentation Lead | Dashboard + Random Forest |
-| Jayasurya Sakthivel | Data & Modelling Lead | Preprocessing + Evaluation |
-
 ## Architecture
 
 ```
@@ -63,7 +53,7 @@ python dashboard/app.py
 pytest tests/
 ```
 
-## Project Status (Week 5–8 Remaining)
+## Project Status 
 
 | Task | Status |
 |---|---|
